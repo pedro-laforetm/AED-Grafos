@@ -39,13 +39,12 @@ g++ --version
 La carpeta del proyecto debe mantener una estructura similar a esta:
 
 ```text
-Proyecto/
+AED-Grafos/
 │
 ├── cpp/
 │   ├── main.cpp
 │   ├── Grafo.cpp
-│   ├── Grafo.h
-│   └── main.exe
+│   └── Grafo.h
 │
 └── python/
     ├── preprocesar_grafo.py
